@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skincare Landing Page</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:linear-gradient(120deg,#cfded7,#c9d8c7);
+}
+
+/* CONTAINER */
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+background:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 30px;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+.btn{
+background:black;
+color:white;
+padding:8px 18px;
+border-radius:20px;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:60px 40px;
+flex-wrap:wrap;
+}
+
+.hero-text{
+flex:1;
+}
+
+.hero-text h1{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.hero-text p{
+margin-bottom:20px;
+color:#666;
+}
+
+.hero img{
+width:350px;
+}
+
+/* STATS */
+
+.stats{
+display:flex;
+justify-content:space-around;
+background:#f6e9e9;
+padding:25px;
+text-align:center;
+}
+
+.stats h2{
+font-size:28px;
+}
+
+/* FEATURES */
+
+.features{
+display:flex;
+align-items:center;
+gap:40px;
+padding:60px 40px;
+flex-wrap:wrap;
+}
+
+.features img{
+width:300px;
+}
+
+.features-text{
+flex:1;
+}
+
+/* PRODUCTS */
+
+.products{
+padding:60px 40px;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+margin-top:30px;
+}
+
+.card{
+background:#fafafa;
+padding:20px;
+border-radius:10px;
+text-align:center;
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+/* PROMO */
+
+.promo{
+display:flex;
+align-items:center;
+gap:40px;
+padding:60px 40px;
+background:#f6e9e9;
+flex-wrap:wrap;
+}
+
+.promo img{
+width:350px;
+}
+
+/* TESTIMONIAL */
+
+.testimonials{
+padding:60px 40px;
+}
+
+.review-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+margin-top:30px;
+}
+
+.review{
+background:#fafafa;
+padding:20px;
+border-radius:10px;
+}
+
+/* SUBSCRIBE */
+
+.subscribe{
+background:#f6e9e9;
+padding:50px;
+text-align:center;
+}
+
+.subscribe input{
+padding:12px;
+width:250px;
+border:none;
+margin-top:10px;
+}
+
+.subscribe button{
+padding:12px 20px;
+border:none;
+background:black;
+color:white;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#eee;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.features{
+flex-direction:column;
+text-align:center;
+}
+
+.promo{
+flex-direction:column;
+text-align:center;
+}
+
+.product-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.review-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:600px){
+
+nav ul{
+display:none;
+}
+
+.product-grid{
+grid-template-columns:1fr;
+}
+
+.review-grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:30px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- NAVBAR -->
+
+<nav>
+
+<h2>Bonatica</h2>
+
+<ul>
+<li><a href="#">About</a></li>
+<li><a href="#">Products</a></li>
+<li><a href="#">Reviews</a></li>
+</ul>
+
+<a class="btn" href="#">Book Now</a>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-text">
+<h1>Love Your Skin,<br>Every Skin</h1>
+
+<p>Elevate your glow with clean skincare products.</p>
+
+<a class="btn" href="#">Order Now</a>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273">
+
+</section>
+
+<!-- STATS -->
+
+<div class="stats">
+
+<div>
+<h2>10k+</h2>
+<p>Clients</p>
+</div>
+
+<div>
+<h2>4.6 ⭐</h2>
+<p>Ratings</p>
+</div>
+
+<div>
+<h2>2M</h2>
+<p>Products Sold</p>
+</div>
+
+</div>
+
+<!-- FEATURES -->
+
+<section class="features">
+
+<img src="https://images.unsplash.com/photo-1608248597279-f99d160bfcbc">
+
+<div class="features-text">
+
+<h2>Why Our Skincare Is Good For You</h2>
+
+<p>Clean ingredients, dermatologically tested formulas and visible results.</p>
+
+</div>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products">
+
+<h2>Our Best Sellers</h2>
+
+<div class="product-grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd">
+<h3>Glow Revival Set</h3>
+<p>$25</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908">
+<h3>Blemish Rescue</h3>
+<p>$22</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b">
+<h3>Age Defy Kit</h3>
+<p>$27</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PROMO -->
+
+<section class="promo">
+
+<div>
+<h2>Clean Formulas.<br>Visible Changes.</h2>
+<p>Luxury skincare rooted in mindfulness.</p>
+</div>
+
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9">
+
+</section>
+
+<!-- TESTIMONIAL -->
+
+<section class="testimonials">
+
+<h2>What our customers say</h2>
+
+<div class="review-grid">
+
+<div class="review">
+<p>My skin has never felt this hydrated.</p>
+</div>
+
+<div class="review">
+<p>Best skincare I've used!</p>
+</div>
+
+<div class="review">
+<p>Amazing glow after using this.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- SUBSCRIBE -->
+
+<section class="subscribe">
+
+<h2>Subscribe to our newsletter</h2>
+
+<input type="email" placeholder="Enter email">
+
+<button>Subscribe</button>
+
+</section>
+
+<footer>
+
+<p>© 2026 Bonatica Skincare</p>
+
+</footer>
+
+</div>
+
+</body>
+</html>
